@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://e8ah5sqelsv8"]
+
+[ext_resource type="Texture2D" uid="uid://doeg07fm7mnr" path="res://1000_F_122939679_d0EwmFrZpa2u6hyWvwU8TiANPvqUhTCA.jpg" id="1_hylrg"]
+
+[node name="TheEnd" type="Node"]
+
+[node name="TextureRect" type="TextureRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_hylrg")
